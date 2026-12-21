@@ -38,6 +38,6 @@ Real-time display of voting results
 Built-in feedback system
 Let's Connect
 
-LinkedIn Email
+ateebulhassan082@gmail.com
 
 ⭐ Thanks for visiting my profile! Feel free to star my repos. ⭐
