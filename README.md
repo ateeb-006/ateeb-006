@@ -1,5 +1,6 @@
 Hi, I'm M. Ateeb Ul Hassan 
-Flutter Developer | Firebase | Mobile App Development
+Flutter Developer | Firebase | Mobile App Development   
+
 About Me
 
 I'm a Computer Science graduate (KICSIT, Kahuta) with a strong interest in mobile app development and modern software solutions. I build apps with Flutter and Firebase, and I enjoy solving real-world problems with clean, user-friendly and scalable software.
