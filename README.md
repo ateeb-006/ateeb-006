@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Ateeb 👋
+AI engineer · AI Enthusiast · Problem Solver
+👨‍💻 About Me
+🎓 I'm studying / working as internee in Qararix, Pakistan
+🔭 Currently working on sesnsebud
+🌱 Currently learning AI trainning
+🤝 Looking to collaborate on AI related projects
+💬 Ask me about AI, Flutter 
+🚀 Featured Projects
+E-Commerce application	flutter, android studio
+Courier service application  flutter, google maps APIs 
+📫 Let's Connect
 
-<!--
-**ateeb-006/ateeb-006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+LinkedIn Email Portfolio
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ If you like my work, consider giving a star to my repos! ⭐
